@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.79%",
-    "time": 2825,
-    "timeDay": 3756,
-    "timeWeek": 5392,
-    "timeMonth": 3293,
-    "timeYear": 2931,
+    "time": 2834,
+    "timeDay": 11265,
+    "timeWeek": 6046,
+    "timeMonth": 3609,
+    "timeYear": 2938,
     "dailyMinutesDown": {
       "2026-03-10": 18,
       "2026-03-11": 135,
@@ -98,7 +98,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ihc2022.org.ico",
     "slug": "ihc2022-org",
     "status": "down",
-    "uptime": "51.90%",
+    "uptime": "51.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -109,7 +109,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1196,
+      "2026-12-03": 1414,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -472,8 +473,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -487,11 +487,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.79%",
-    "time": 2807,
-    "timeDay": 2766,
-    "timeWeek": 1518,
-    "timeMonth": 1405,
-    "timeYear": 1796,
+    "time": 2805,
+    "timeDay": 1207,
+    "timeWeek": 1530,
+    "timeMonth": 1404,
+    "timeYear": 1798,
     "dailyMinutesDown": {
       "2026-01-29": 36,
       "2026-03-30": 208,
